@@ -1,0 +1,5 @@
+# --- Ignore Files ---
+node_modules
+.pnpm-store
+dist/
+tsconfig.tsbuildinfo

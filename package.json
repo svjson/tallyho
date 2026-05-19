@@ -1,0 +1,50 @@
+{
+  "name": "tallyho",
+  "version": "0.1.0",
+  "description": "General-purpose benchmark visualizer and explorer for CSV benchmark snapshots",
+  "author": "Sven Johansson <johansson.sven@gmail.com>",
+  "license": "ISC",
+  "keywords": [
+    "benchmark",
+    "csv",
+    "visualization",
+    "history",
+    "trends",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/svjson/tallyho.git"
+  },
+  "homepage": "https://github.com/svjson/tallyho",
+  "bugs": {
+    "url": "https://github.com/svjson/tallyho/issues"
+  },
+  "packageManager": "pnpm@10.33.2",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "docs"
+  ],
+  "main": "dist/cli.js",
+  "bin": {
+    "tallyho": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc && cp -r src/public/. dist/public && cp dist/client/app.js dist/public/app.js",
+    "dev": "ts-node src/cli.ts ../benchmark-examples-2",
+    "start": "node dist/cli.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3",
+    "vitest": "3.2.4"
+  }
+}

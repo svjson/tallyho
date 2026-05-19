@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tallyho</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Tallyho</div>
+    <label class="field">
+      <span>View</span>
+      <select id="view-select"></select>
+    </label>
+    <label class="field" id="category-field">
+      <span>Category</span>
+      <select id="category-select"></select>
+    </label>
+    <label class="field">
+      <span>Benchmark</span>
+      <select id="benchmark-select"></select>
+    </label>
+    <label class="check">
+      <input id="log-scale" type="checkbox">
+      <span>Log</span>
+    </label>
+    <label class="check">
+      <input id="range-mode" type="checkbox">
+      <span>Range</span>
+    </label>
+    <button id="copy-range" class="button" type="button" disabled>Copy CSV</button>
+    <button id="save-combo" class="button" type="button">Save Combo</button>
+  </header>
+
+  <section class="filters">
+    <div class="filter-row">
+      <div class="filter-label">Groups</div>
+      <div id="metric-groups" class="segmented"></div>
+    </div>
+    <div class="filter-row">
+      <div class="filter-label">Series</div>
+      <div id="metric-list" class="metric-rows"></div>
+      <details id="overlay-details" class="overlay">
+        <summary>Overlays <span id="overlay-count">0</span></summary>
+        <div id="overlay-list" class="overlay-list"></div>
+      </details>
+    </div>
+  </section>
+
+  <main class="workspace">
+    <div id="status" class="status">Loading...</div>
+    <canvas id="chart" class="chart" width="1200" height="700"></canvas>
+  </main>
+
+  <footer class="footer">
+    <span id="range-info"></span>
+    <span id="footer-info"></span>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
