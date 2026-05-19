@@ -1,5 +1,5 @@
 {
-  "name": "tallyho",
+  "name": "@svjsonx/tallyho",
   "version": "0.1.0",
   "description": "General-purpose benchmark visualizer and explorer for CSV benchmark snapshots",
   "author": "Sven Johansson <johansson.sven@gmail.com>",

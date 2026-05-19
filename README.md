@@ -2,10 +2,10 @@
 
 > A practical benchmark visualizer for CSV snapshots with fast historical and trend analysis
 
-[![npm version](https://img.shields.io/npm/v/tallyho.svg)](https://www.npmjs.com/package/tallyho)
+[![npm version](https://img.shields.io/npm/v/@svjsonx%2Ftallyho.svg)](https://www.npmjs.com/package/@svjsonx/tallyho)
 [![GitHub](https://img.shields.io/badge/GitHub-svjson%2Ftallyho-blue?logo=github)](https://github.com/svjson/tallyho)
 [![License: ISC](https://img.shields.io/badge/license-ISC-green.svg)](LICENSE)
-[![Node](https://img.shields.io/node/v/tallyho)](https://www.npmjs.com/package/tallyho)
+[![Node](https://img.shields.io/node/v/@svjsonx%2Ftallyho)](https://www.npmjs.com/package/@svjsonx/tallyho)
 
 ## Features
 
@@ -26,6 +26,14 @@
 ### Install and run as a command
 
 Tallyho is designed for use as a global command.
+
+Install from npm:
+
+```sh
+pnpm add -g @svjsonx/tallyho
+```
+
+For local development, use:
 
 ```sh
 pnpm install
